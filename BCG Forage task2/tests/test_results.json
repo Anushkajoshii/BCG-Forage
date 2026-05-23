@@ -1,0 +1,245 @@
+{
+  "passed": 34,
+  "failed": 0,
+  "total": 34,
+  "results": [
+    {
+      "test": "Microsoft Revenue 2025",
+      "query": "What is Microsoft revenue?",
+      "expected": "281,724",
+      "passed": true,
+      "response": "\ud83d\udcc8  Microsoft \u2014 Total Revenue FY2025\n  \u2022 Revenue : $281,724M  ($281.72B)\n  \u2022 Fiscal year ends: FY ends June 30\n  \u2022 YoY Change : +14.93%\n\n  \ud83d\udca1 Ask 'revenue trend for Microsoft' for a 3-year view."
+    },
+    {
+      "test": "Tesla Revenue 2024",
+      "query": "Tesla revenue 2024",
+      "expected": "97,690",
+      "passed": true,
+      "response": "\ud83d\udcc8  Tesla \u2014 Total Revenue FY2024\n  \u2022 Revenue : $97,690M  ($97.69B)\n  \u2022 Fiscal year ends: FY ends December 31\n  \u2022 YoY Change : +0.95%\n\n  \ud83d\udca1 Ask 'revenue trend for Tesla' for a 3-year view."
+    },
+    {
+      "test": "Apple Revenue 2023",
+      "query": "Apple revenue 2023",
+      "expected": "383,285",
+      "passed": true,
+      "response": "\ud83d\udcc8  Apple \u2014 Total Revenue FY2023\n  \u2022 Revenue : $383,285M  ($383.29B)\n  \u2022 Fiscal year ends: FY ends late September\n\n  \ud83d\udca1 Ask 'revenue trend for Apple' for a 3-year view."
+    },
+    {
+      "test": "Microsoft Revenue Trend",
+      "query": "Revenue trend for Microsoft",
+      "expected": "CAGR",
+      "passed": true,
+      "response": "\ud83d\udcc8  Microsoft \u2014 Revenue Trend FY2023\u2013FY2025\n  FY2023:    $211,915M  $211.91B  (base year)\n  FY2024:    $245,122M  $245.12B  (+15.67% YoY)\n  FY2025:    $281,724M  $281.72B  (+14.93% YoY)\n\n  \u2022 2-Year CAGR: +15.30%\n  \u2022 Microsoft demonstrates strong, consistent growth driven by Azure cloud and Copilot AI."
+    },
+    {
+      "test": "Tesla Revenue Trend",
+      "query": "Revenue trend for Tesla",
+      "expected": "FY2023",
+      "passed": true,
+      "response": "\ud83d\udcc8  Tesla \u2014 Revenue Trend FY2023\u2013FY2025\n  FY2023:     $96,773M  $96.77B  (base year)\n  FY2024:     $97,690M  $97.69B  (+0.95% YoY)\n  FY2025:     $94,827M  $94.83B  (-2.93% YoY)\n\n  \u2022 2-Year CAGR: -1.01%\n  \u2022 Tesla's revenue plateaued around $95-98B amid pricing pressure and EV market saturation."
+    },
+    {
+      "test": "All Companies Revenue 2025",
+      "query": "Compare revenue across all companies",
+      "expected": "Microsoft",
+      "passed": true,
+      "response": "\ud83d\udccb  Cross-Company Comparison \u2014 FY2025\n  Metric                          Microsoft        Tesla          Apple\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Total Revenue                   $281,724M     $94,827M      $416,161M\n  Net Income                      $101,832M      $3,855M      $112,010M\n  Total Assets                    $619,003M    $137,806M      $359,241M\n  Operating Cash Flow             $136,162M     $14,747M      $111,482M\n  Net Profit Margin                  36.15%        4.07%         26.92%\n  Debt-to-Equity                     0.802x       0.663x         3.873x\n\n  \ud83d\udfe2 Microsoft: strong growth  |  \ud83d\udfe1 Apple: stable/mature  |  \ud83d\udd34 Tesla: margin crisis"
+    },
+    {
+      "test": "Microsoft Net Income 2025",
+      "query": "What is Microsoft net income?",
+      "expected": "101,832",
+      "passed": true,
+      "response": "\ud83d\udcb0  Microsoft \u2014 Net Income FY2025\n  \u2022 Net Income   : $101,832M  ($101.83B)\n  \u2022 Profit Margin: 36.15%\n  \u2022 YoY Change   : +15.54%"
+    },
+    {
+      "test": "Tesla Net Income 2024",
+      "query": "Tesla net income 2024",
+      "expected": "7,153",
+      "passed": true,
+      "response": "\ud83d\udcb0  Tesla \u2014 Net Income FY2024\n  \u2022 Net Income   : $7,153M  ($7.15B)\n  \u2022 Profit Margin: 7.32%\n  \u2022 YoY Change   : -52.23%\n\n  \u26a0\ufe0f  Tesla shows severe earnings deterioration. Net income declined ~74% over FY2023\u2013FY2025 despite stable revenue, primarily due to aggressive price cuts and margin compression in the EV segment."
+    },
+    {
+      "test": "Apple Net Income 2023",
+      "query": "What is Apple net income 2023?",
+      "expected": "96,995",
+      "passed": true,
+      "response": "\ud83d\udcb0  Apple \u2014 Net Income FY2023\n  \u2022 Net Income   : $96,995M  ($97.00B)\n  \u2022 Profit Margin: 25.31%"
+    },
+    {
+      "test": "Tesla Net Income Trend",
+      "query": "Net income trend for Tesla",
+      "expected": "CAGR",
+      "passed": true,
+      "response": "\ud83d\udcb0  Tesla \u2014 Net Income Trend FY2023\u2013FY2025\n  FY2023:     $14,974M  Margin: 15.47%  (base year)\n  FY2024:      $7,153M  Margin: 7.32%  (-52.23% YoY)\n  FY2025:      $3,855M  Margin: 4.07%  (-46.11% YoY)\n\n  \u2022 2-Year CAGR: -49.26%\n\n  \u26a0\ufe0f  Risk Note: Tesla shows severe earnings deterioration. Net income declined ~74% over FY2023\u2013FY2025 despite stable revenue, primarily due to aggressive price cuts and margin compression in the EV segment."
+    },
+    {
+      "test": "All Net Income 2025",
+      "query": "Compare net income all companies",
+      "expected": "Microsoft",
+      "passed": true,
+      "response": "\ud83d\udccb  Cross-Company Comparison \u2014 FY2025\n  Metric                          Microsoft        Tesla          Apple\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Total Revenue                   $281,724M     $94,827M      $416,161M\n  Net Income                      $101,832M      $3,855M      $112,010M\n  Total Assets                    $619,003M    $137,806M      $359,241M\n  Operating Cash Flow             $136,162M     $14,747M      $111,482M\n  Net Profit Margin                  36.15%        4.07%         26.92%\n  Debt-to-Equity                     0.802x       0.663x         3.873x\n\n  \ud83d\udfe2 Microsoft: strong growth  |  \ud83d\udfe1 Apple: stable/mature  |  \ud83d\udd34 Tesla: margin crisis"
+    },
+    {
+      "test": "Tesla Net Income Change",
+      "query": "How has net income changed for Tesla",
+      "expected": "46",
+      "passed": true,
+      "response": "\ud83d\udcb0  Tesla \u2014 Net Income Trend FY2023\u2013FY2025\n  FY2023:     $14,974M  Margin: 15.47%  (base year)\n  FY2024:      $7,153M  Margin: 7.32%  (-52.23% YoY)\n  FY2025:      $3,855M  Margin: 4.07%  (-46.11% YoY)\n\n  \u2022 2-Year CAGR: -49.26%\n\n  \u26a0\ufe0f  Risk Note: Tesla shows severe earnings deterioration. Net income declined ~74% over FY2023\u2013FY2025 despite stable revenue, primarily due to aggressive price cuts and margin compression in the EV segment."
+    },
+    {
+      "test": "Microsoft Margin 2025",
+      "query": "What is the profit margin for Microsoft?",
+      "expected": "36.15",
+      "passed": true,
+      "response": "\ud83d\udcc9  Microsoft \u2014 Net Profit Margin FY2025\n  \u2022 Net Profit Margin : 36.15%\n  \u2022 Revenue           : $281,724M\n  \u2022 Net Income        : $101,832M"
+    },
+    {
+      "test": "Apple Margin Trend",
+      "query": "Profit margin trend for Apple",
+      "expected": "FY2023",
+      "passed": true,
+      "response": "\ud83d\udcc9  Apple \u2014 Net Profit Margin Trend FY2023\u2013FY2025\n  FY2023: 25.31%\n  FY2024: 23.97%\n  FY2025: 26.92%\n\n  \u2022 4%), driven by growing Services"
+    },
+    {
+      "test": "All Margins 2025",
+      "query": "Compare margins across all companies",
+      "expected": "Tesla",
+      "passed": true,
+      "response": "\ud83d\udccb  Cross-Company Comparison \u2014 FY2025\n  Metric                          Microsoft        Tesla          Apple\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Total Revenue                   $281,724M     $94,827M      $416,161M\n  Net Income                      $101,832M      $3,855M      $112,010M\n  Total Assets                    $619,003M    $137,806M      $359,241M\n  Operating Cash Flow             $136,162M     $14,747M      $111,482M\n  Net Profit Margin                  36.15%        4.07%         26.92%\n  Debt-to-Equity                     0.802x       0.663x         3.873x\n\n  \ud83d\udfe2 Microsoft: strong growth  |  \ud83d\udfe1 Apple: stable/mature  |  \ud83d\udd34 Tesla: margin crisis"
+    },
+    {
+      "test": "Microsoft Balance Sheet 2025",
+      "query": "Balance sheet for Microsoft",
+      "expected": "619,003",
+      "passed": true,
+      "response": "\ud83c\udfe6  Microsoft \u2014 Balance Sheet FY2025\n  \u2022 Total Assets      : $619,003M\n  \u2022 Total Liabilities : $275,524M\n  \u2022 Equity            : $343,479M\n  \u2022 Debt-to-Equity    : 0.802x"
+    },
+    {
+      "test": "Tesla Assets 2024",
+      "query": "What are Tesla total assets 2024?",
+      "expected": "122,070",
+      "passed": true,
+      "response": "\ud83c\udfe6  Tesla \u2014 Balance Sheet FY2024\n  \u2022 Total Assets      : $122,070M\n  \u2022 Total Liabilities : $48,390M\n  \u2022 Equity            : $73,680M\n  \u2022 Debt-to-Equity    : 0.657x"
+    },
+    {
+      "test": "Apple Liabilities 2025",
+      "query": "Apple total liabilities 2025",
+      "expected": "285,508",
+      "passed": true,
+      "response": "\ud83c\udfe6  Apple \u2014 Balance Sheet FY2025\n  \u2022 Total Assets      : $359,241M\n  \u2022 Total Liabilities : $285,508M\n  \u2022 Equity            : $73,733M\n  \u2022 Debt-to-Equity    : 3.873x"
+    },
+    {
+      "test": "Apple D/E 2025",
+      "query": "Debt to equity ratio for Apple",
+      "expected": "3.873",
+      "passed": true,
+      "response": "\ud83d\udcd0  Apple \u2014 Debt-to-Equity Ratio FY2025\n  \u2022 D/E Ratio  : 3.873x\n  \u2022 Total Liabilities : $285,508M\n  \u2022 Equity            : $73,733M\n\n  \u26a0\ufe0f  Context: Apple's debt-to-equity ratio is high (>3.9x), but this is a deliberate capital structure choice driven by an aggressive share buyback programme, not a sign of financial distress. Context is essential when interpreting this metric."
+    },
+    {
+      "test": "Tesla D/E 2024",
+      "query": "Apple D/E is high right?",
+      "expected": "buyback",
+      "passed": true,
+      "response": "\ud83d\udcd0  Apple \u2014 Debt-to-Equity Ratio FY2025\n  \u2022 D/E Ratio  : 3.873x\n  \u2022 Total Liabilities : $285,508M\n  \u2022 Equity            : $73,733M\n\n  \u26a0\ufe0f  Context: Apple's debt-to-equity ratio is high (>3.9x), but this is a deliberate capital structure choice driven by an aggressive share buyback programme, not a sign of financial distress. Context is essential when interpreting this metric."
+    },
+    {
+      "test": "All D/E 2025",
+      "query": "Compare D/E across all companies",
+      "expected": "Apple",
+      "passed": true,
+      "response": "\ud83d\udccb  Cross-Company Comparison \u2014 FY2025\n  Metric                          Microsoft        Tesla          Apple\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Total Revenue                   $281,724M     $94,827M      $416,161M\n  Net Income                      $101,832M      $3,855M      $112,010M\n  Total Assets                    $619,003M    $137,806M      $359,241M\n  Operating Cash Flow             $136,162M     $14,747M      $111,482M\n  Net Profit Margin                  36.15%        4.07%         26.92%\n  Debt-to-Equity                     0.802x       0.663x         3.873x\n\n  \ud83d\udfe2 Microsoft: strong growth  |  \ud83d\udfe1 Apple: stable/mature  |  \ud83d\udd34 Tesla: margin crisis"
+    },
+    {
+      "test": "Microsoft OCF 2025",
+      "query": "Operating cash flow for Microsoft",
+      "expected": "136,162",
+      "passed": true,
+      "response": "\ud83d\udcb3  Microsoft \u2014 Operating Cash Flow FY2025\n  \u2022 Operating Cash Flow: $136,162M  ($136.16B)\n  \u2022 Cash Conversion %  : 133.7%  (OCF / Net Income)\n  \u2022 YoY Change         : +14.86%\n\n  \ud83d\udca1 Cash conversion >100% means the company collects more cash than its reported earnings."
+    },
+    {
+      "test": "Apple OCF All",
+      "query": "Compare cash flow all companies",
+      "expected": "Apple",
+      "passed": true,
+      "response": "\ud83d\udccb  Cross-Company Comparison \u2014 FY2025\n  Metric                          Microsoft        Tesla          Apple\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Total Revenue                   $281,724M     $94,827M      $416,161M\n  Net Income                      $101,832M      $3,855M      $112,010M\n  Total Assets                    $619,003M    $137,806M      $359,241M\n  Operating Cash Flow             $136,162M     $14,747M      $111,482M\n  Net Profit Margin                  36.15%        4.07%         26.92%\n  Debt-to-Equity                     0.802x       0.663x         3.873x\n\n  \ud83d\udfe2 Microsoft: strong growth  |  \ud83d\udfe1 Apple: stable/mature  |  \ud83d\udd34 Tesla: margin crisis"
+    },
+    {
+      "test": "Tesla OCF 2024",
+      "query": "Tesla operating cash flow 2024",
+      "expected": "14,923",
+      "passed": true,
+      "response": "\ud83d\udcb3  Tesla \u2014 Operating Cash Flow FY2024\n  \u2022 Operating Cash Flow: $14,923M  ($14.92B)\n  \u2022 Cash Conversion %  : 208.6%  (OCF / Net Income)\n  \u2022 YoY Change         : +12.58%\n\n  \ud83d\udca1 Cash conversion >100% means the company collects more cash than its reported earnings."
+    },
+    {
+      "test": "Microsoft Full Summary",
+      "query": "Full financial summary for Microsoft",
+      "expected": "CAGR",
+      "passed": true,
+      "response": "\ud83d\udcca  Microsoft \u2014 Full 3-Year Financial Trend\n\n  Metric                             FY2023       FY2024       FY2025\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Total Revenue                   $211,915M    $245,122M    $281,724M\n  Net Income                       $72,361M     $88,136M    $101,832M\n  Total Assets                    $411,976M    $512,163M    $619,003M\n  Total Liabilities               $205,753M    $243,686M    $275,524M\n  Equity                          $206,223M    $268,477M    $343,479M\n  Operating Cash Flow              $87,582M    $118,548M    $136,162M\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Net Profit Margin %                 34.15        35.96        36.15\n  Debt-to-Equity (x)                   1.00         0.91         0.80\n\n  \u2022 Revenue CAGR (2023\u20132025)    : +15.30%\n  \u2022 Net Income CAGR (2023\u20132025) : +18.63%"
+    },
+    {
+      "test": "Tesla Full Summary",
+      "query": "Full summary for Tesla",
+      "expected": "earnings deterioration",
+      "passed": true,
+      "response": "\ud83d\udcca  Tesla \u2014 Full 3-Year Financial Trend\n\n  Metric                             FY2023       FY2024       FY2025\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Total Revenue                    $96,773M     $97,690M     $94,827M\n  Net Income                       $14,974M      $7,153M      $3,855M\n  Total Assets                    $106,618M    $122,070M    $137,806M\n  Total Liabilities                $43,009M     $48,390M     $54,941M\n  Equity                           $63,609M     $73,680M     $82,865M\n  Operating Cash Flow              $13,256M     $14,923M     $14,747M\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Net Profit Margin %                 15.47         7.32         4.07\n  Debt-to-Equity (x)                   0.68         0.66         0.66\n\n  \u2022 Revenue CAGR (2023\u20132025)    : -1.01%\n  \u2022 Net Income CAGR (2023\u20132025) : -49.26%\n\n  \u26a0\ufe0f  Tesla shows severe earnings deterioration. Net income declined ~74% over FY2023\u2013FY2025 despite stable revenue, primarily due to aggressive price cuts and margin compression in the EV segment."
+    },
+    {
+      "test": "Apple Full Summary",
+      "query": "Everything for Apple",
+      "expected": "FY2023",
+      "passed": true,
+      "response": "\ud83d\udcca  Apple \u2014 Full 3-Year Financial Trend\n\n  Metric                             FY2023       FY2024       FY2025\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Total Revenue                   $383,285M    $391,035M    $416,161M\n  Net Income                       $96,995M     $93,736M    $112,010M\n  Total Assets                    $352,583M    $364,980M    $359,241M\n  Total Liabilities               $290,437M    $308,030M    $285,508M\n  Equity                           $62,146M     $56,950M     $73,733M\n  Operating Cash Flow             $110,543M    $118,254M    $111,482M\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Net Profit Margin %                 25.31        23.97        26.92\n  Debt-to-Equity (x)                   4.67         5.41         3.87\n\n  \u2022 Revenue CAGR (2023\u20132025)    : +4.20%\n  \u2022 Net Income CAGR (2023\u20132025) : +7.46%\n\n  \u26a0\ufe0f  Apple's debt-to-equity ratio is high (>3.9x), but this is a deliberate capital structure choice driven by an aggressive share buyback programme, not a sign of financial distress. Context is essential when interpreting this metric."
+    },
+    {
+      "test": "FY2025 Snapshot",
+      "query": "FY2025 snapshot",
+      "expected": "Strong",
+      "passed": true,
+      "response": "\ud83c\udfc6  FY2025 Executive Snapshot \u2014 Microsoft vs Apple vs Tesla\n\n  Company         Revenue   Net Income   Margin      D/E          OCF\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Microsoft      $281.72B     $101.83B    36.1%    0.80x     $136.16B  \ud83d\udfe2 Strong\n  Apple          $416.16B     $112.01B    26.9%    3.87x     $111.48B  \ud83d\udfe1 Stable\n  Tesla           $94.83B       $3.85B     4.1%    0.66x      $14.75B  \ud83d\udd34 Decline\n\n  \ud83d\udccc Key Takeaways:\n  \u2022 Microsoft: Strongest revenue growth (CAGR +15.3%), expanding margins, best earnings quality.\n  \u2022 Apple: Highest absolute revenue ($416B) and cash flow, stable margins, high D/E (buybacks).\n  \u2022 Tesla: Revenue stagnation, net income down ~74% FY2023\u2192FY2025, margin crisis."
+    },
+    {
+      "test": "All Metrics Comparison",
+      "query": "Compare all metrics for 2025",
+      "expected": "Microsoft",
+      "passed": true,
+      "response": "\ud83d\udccb  Cross-Company Comparison \u2014 FY2025\n  Metric                          Microsoft        Tesla          Apple\n  \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Total Revenue                   $281,724M     $94,827M      $416,161M\n  Net Income                      $101,832M      $3,855M      $112,010M\n  Total Assets                    $619,003M    $137,806M      $359,241M\n  Operating Cash Flow             $136,162M     $14,747M      $111,482M\n  Net Profit Margin                  36.15%        4.07%         26.92%\n  Debt-to-Equity                     0.802x       0.663x         3.873x\n\n  \ud83d\udfe2 Microsoft: strong growth  |  \ud83d\udfe1 Apple: stable/mature  |  \ud83d\udd34 Tesla: margin crisis"
+    },
+    {
+      "test": "Tesla Analyst Notes",
+      "query": "Analyst notes on Tesla",
+      "expected": "margin",
+      "passed": true,
+      "response": "\ud83d\udcdd  Tesla \u2014 Analyst Notes\n\n  Tesla's revenue plateaued around $95-98B amid pricing pressure and EV market saturation. Net income collapsed ~74% from FY2023 to FY2025, compressing margins from 15.5% to 4.1%. Operating cash flow remained relatively resilient. Balance sheet is clean with D/E below 0.7x.\n\n  \u26a0\ufe0f  Risk Flag: Tesla shows severe earnings deterioration. Net income declined ~74% over FY2023\u2013FY2025 despite stable revenue, primarily due to aggressive price cuts and margin compression in the EV segment."
+    },
+    {
+      "test": "Apple Analyst Notes",
+      "query": "Tell me about Apple",
+      "expected": "buyback",
+      "passed": true,
+      "response": "\ud83d\udcdd  Apple \u2014 Analyst Notes\n\n  Apple's revenue was broadly flat in FY2024 then recovered in FY2025 (+6.4%), driven by growing Services. Net profit margin held ~24-27%, showing exceptional efficiency at scale. Operating cash flow exceeded $110B per year \u2014 highest in absolute terms. High D/E (>4x) reflects deliberate share buyback strategy, not financial distress.\n\n  \u26a0\ufe0f  Risk Flag: Apple's debt-to-equity ratio is high (>3.9x), but this is a deliberate capital structure choice driven by an aggressive share buyback programme, not a sign of financial distress. Context is essential when interpreting this metric."
+    },
+    {
+      "test": "Help",
+      "query": "help",
+      "expected": "Microsoft",
+      "passed": true,
+      "response": "\ud83e\udd16  GFC Financial Chatbot \u2014 Supported Queries\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  Companies covered : Microsoft (MSFT), Tesla (TSLA), Apple (AAPL)\n  Years covered     : FY2023, FY2024, FY2025\n\n  REVENUE\n  \u2022 'What is Microsoft revenue?'  / 'Apple revenue 2024'\n  \u2022 'Revenue trend for Tesla'\n  \u2022 'Compare revenue across all companies'\n\n  NET INCOME / PROFIT\n  \u2022 'What is Tesla net income?'  / 'Net income 2023 for Apple'\n  \u2022 'Net income trend for Microsoft'\n  \u2022 'Compare net income all companies 2025'\n\n  MARGINS\n  \u2022 'What is the profit margin for Apple?'\n  \u2022 'Profit margin trend for Microsoft'\n  \u2022 'Compare margins across all companies'\n\n  BALANCE SHEET\n  \u2022 'Balance sheet for Tesla 2024'\n  \u2022 'What are Microsoft total assets?'\n\n  DEBT-TO-EQUITY\n  \u2022 'Debt to equity ratio for Apple'\n  \u2022 'Compare D/E across all companies'\n\n  CASH FLOW\n  \u2022 'Operating cash flow for Microsoft'\n  \u2022 'Compare cash flow all companies 2025'\n\n  SUMMARIES & COMPARISONS\n  \u2022 'Full financial summary for Tesla'\n  \u2022 'Compare all metrics for 2025'\n  \u2022 'FY2025 snapshot'\n  \u2022 'Analyst notes on Apple'\n\n  Type 'exit' or 'quit' to leave."
+    },
+    {
+      "test": "Unknown Query",
+      "query": "What is the weather today?",
+      "expected": "couldn't identify",
+      "passed": true,
+      "response": "\u2753  I couldn't identify a company or metric in your question.\n   I cover Microsoft, Tesla, and Apple for FY2023\u2013FY2025.\n   Type 'help' to see the full list of supported queries."
+    },
+    {
+      "test": "Empty Query",
+      "query": "",
+      "expected": "Please enter",
+      "passed": true,
+      "response": "Please enter a financial question. Type 'help' to see available queries."
+    }
+  ]
+}

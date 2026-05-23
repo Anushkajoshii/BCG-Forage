@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "client": "Global Finance Corp. (GFC)",
+    "analyst": "BCG GenAI Consulting Team",
+    "currency": "USD Millions",
+    "fiscal_years": [2023, 2024, 2025],
+    "fiscal_year_notes": {
+      "Microsoft": "FY ends June 30",
+      "Tesla": "FY ends December 31",
+      "Apple": "FY ends late September"
+    },
+    "sources": {
+      "Microsoft": "https://www.microsoft.com/investor/reports/ar25/index.html",
+      "Tesla": "https://stocklight.com/stocks/us/nasdaq-tsla/tesla/annual-reports/nasdaq-tsla-2026-10K-26574326.pdf",
+      "Apple": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+    }
+  },
+  "companies": {
+    "Microsoft": {
+      "ticker": "MSFT",
+      "annual": {
+        "2023": {
+          "total_revenue": 211915,
+          "net_income": 72361,
+          "total_assets": 411976,
+          "total_liabilities": 205753,
+          "operating_cash_flow": 87582,
+          "equity": 206223,
+          "net_profit_margin_pct": 34.15,
+          "debt_to_equity": 0.998,
+          "asset_turnover": 0.514,
+          "cash_conversion_pct": 121.05
+        },
+        "2024": {
+          "total_revenue": 245122,
+          "net_income": 88136,
+          "total_assets": 512163,
+          "total_liabilities": 243686,
+          "operating_cash_flow": 118548,
+          "equity": 268477,
+          "net_profit_margin_pct": 35.96,
+          "debt_to_equity": 0.908,
+          "asset_turnover": 0.479,
+          "cash_conversion_pct": 134.51
+        },
+        "2025": {
+          "total_revenue": 281724,
+          "net_income": 101832,
+          "total_assets": 619003,
+          "total_liabilities": 275524,
+          "operating_cash_flow": 136162,
+          "equity": 343479,
+          "net_profit_margin_pct": 36.15,
+          "debt_to_equity": 0.802,
+          "asset_turnover": 0.455,
+          "cash_conversion_pct": 133.72
+        }
+      },
+      "yoy": {
+        "2024": { "revenue_growth_pct": 15.67, "net_income_growth_pct": 21.80, "ocf_growth_pct": 35.36 },
+        "2025": { "revenue_growth_pct": 14.93, "net_income_growth_pct": 15.54, "ocf_growth_pct": 14.86 }
+      },
+      "cagr_2023_2025": { "revenue": 15.30, "net_income": 18.63 },
+      "narrative": "Microsoft demonstrates strong, consistent growth driven by Azure cloud and Copilot AI. Net profit margin expanded from ~34% to ~36%, showing operating leverage. Operating cash flow significantly exceeds net income, indicating high-quality earnings.",
+      "risk_flag": null
+    },
+    "Tesla": {
+      "ticker": "TSLA",
+      "annual": {
+        "2023": {
+          "total_revenue": 96773,
+          "net_income": 14974,
+          "total_assets": 106618,
+          "total_liabilities": 43009,
+          "operating_cash_flow": 13256,
+          "equity": 63609,
+          "net_profit_margin_pct": 15.47,
+          "debt_to_equity": 0.676,
+          "asset_turnover": 0.908,
+          "cash_conversion_pct": 88.53
+        },
+        "2024": {
+          "total_revenue": 97690,
+          "net_income": 7153,
+          "total_assets": 122070,
+          "total_liabilities": 48390,
+          "operating_cash_flow": 14923,
+          "equity": 73680,
+          "net_profit_margin_pct": 7.32,
+          "debt_to_equity": 0.657,
+          "asset_turnover": 0.800,
+          "cash_conversion_pct": 208.63
+        },
+        "2025": {
+          "total_revenue": 94827,
+          "net_income": 3855,
+          "total_assets": 137806,
+          "total_liabilities": 54941,
+          "operating_cash_flow": 14747,
+          "equity": 82865,
+          "net_profit_margin_pct": 4.07,
+          "debt_to_equity": 0.663,
+          "asset_turnover": 0.688,
+          "cash_conversion_pct": 382.54
+        }
+      },
+      "yoy": {
+        "2024": { "revenue_growth_pct": 0.95, "net_income_growth_pct": -52.23, "ocf_growth_pct": 12.58 },
+        "2025": { "revenue_growth_pct": -2.93, "net_income_growth_pct": -46.11, "ocf_growth_pct": -1.18 }
+      },
+      "cagr_2023_2025": { "revenue": -1.01, "net_income": -49.26 },
+      "narrative": "Tesla's revenue plateaued around $95-98B amid pricing pressure and EV market saturation. Net income collapsed ~74% from FY2023 to FY2025, compressing margins from 15.5% to 4.1%. Operating cash flow remained relatively resilient. Balance sheet is clean with D/E below 0.7x.",
+      "risk_flag": "Tesla shows severe earnings deterioration. Net income declined ~74% over FY2023–FY2025 despite stable revenue, primarily due to aggressive price cuts and margin compression in the EV segment."
+    },
+    "Apple": {
+      "ticker": "AAPL",
+      "annual": {
+        "2023": {
+          "total_revenue": 383285,
+          "net_income": 96995,
+          "total_assets": 352583,
+          "total_liabilities": 290437,
+          "operating_cash_flow": 110543,
+          "equity": 62146,
+          "net_profit_margin_pct": 25.31,
+          "debt_to_equity": 4.674,
+          "asset_turnover": 1.087,
+          "cash_conversion_pct": 113.97
+        },
+        "2024": {
+          "total_revenue": 391035,
+          "net_income": 93736,
+          "total_assets": 364980,
+          "total_liabilities": 308030,
+          "operating_cash_flow": 118254,
+          "equity": 56950,
+          "net_profit_margin_pct": 23.97,
+          "debt_to_equity": 5.409,
+          "asset_turnover": 1.071,
+          "cash_conversion_pct": 126.15
+        },
+        "2025": {
+          "total_revenue": 416161,
+          "net_income": 112010,
+          "total_assets": 359241,
+          "total_liabilities": 285508,
+          "equity": 73733,
+          "operating_cash_flow": 111482,
+          "net_profit_margin_pct": 26.92,
+          "debt_to_equity": 3.873,
+          "asset_turnover": 1.159,
+          "cash_conversion_pct": 99.53
+        }
+      },
+      "yoy": {
+        "2024": { "revenue_growth_pct": 2.02, "net_income_growth_pct": -3.36, "ocf_growth_pct": 6.98 },
+        "2025": { "revenue_growth_pct": 6.43, "net_income_growth_pct": 19.50, "ocf_growth_pct": -5.73 }
+      },
+      "cagr_2023_2025": { "revenue": 4.20, "net_income": 7.46 },
+      "narrative": "Apple's revenue was broadly flat in FY2024 then recovered in FY2025 (+6.4%), driven by growing Services. Net profit margin held ~24-27%, showing exceptional efficiency at scale. Operating cash flow exceeded $110B per year — highest in absolute terms. High D/E (>4x) reflects deliberate share buyback strategy, not financial distress.",
+      "risk_flag": "Apple's debt-to-equity ratio is high (>3.9x), but this is a deliberate capital structure choice driven by an aggressive share buyback programme, not a sign of financial distress. Context is essential when interpreting this metric."
+    }
+  }
+}
